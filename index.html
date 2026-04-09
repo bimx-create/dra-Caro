@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Carolina Vaisman | Medicina de Precisión</title>
+    <meta name="description" content="Oncología molecular, medicina de precisión y estrategia clínica integradas.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- HEADER -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">Dra. Carolina Vaisman</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+                    <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                    <li><a href="#colaboraciones" class="nav-link">Colaboraciones</a></li>
+                    <li><a href="#publicaciones" class="nav-link">Publicaciones</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#contacto" class="btn btn-outline" style="margin-right: 15px;">Colaboración</a>
+                <a href="#cita" class="btn btn-primary btn-magnetic">Agendar consulta</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO PRINCIPAL CON EL VIDEO LOCAL -->
+    <section class="hero" id="hero">
+        <div class="hero-video-container hero-bg-parallax">
+            <!-- Cargando el video que ya tienes en la carpeta para garantizar que se vea -->
+            <video class="fullscreen-video" autoplay loop muted playsinline>
+                <source src="WhatsApp Video 2026-04-08 at 3.12.25 PM.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="overlay-gradient"></div>
+
+        <div class="hero-content">
+            <div class="hero-text-wrapper">
+                <div class="reveal-mask">
+                    <span class="subtitle reveal-text">Dra. Carolina Vaisman</span>
+                </div>
+                <h1 class="main-title" id="hero-title">
+                    <span class="split-text">Oncología molecular</span><br>
+                    <span class="split-text">llevada al límite humano.</span>
+                </h1>
+                <div class="reveal-mask">
+                    <p class="hero-description reveal-text delay-1">Integro ciencia, clínica y visión estratégica para
+                        transformar el diagnóstico y redefinir decisiones oncológicas.</p>
+                </div>
+
+                <div class="hero-buttons reveal-mask">
+                    <div class="reveal-text delay-2 flex-buttons">
+                        <a href="#sobre-mi" class="btn btn-primary btn-large btn-magnetic">Descubrir visión</a>
+                        <a href="#cita" class="btn btn-glass btn-magnetic">Agendar consulta</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator hero-scroll fade-up delay-3">
+            <span class="scroll-text">Explorar</span>
+            <div class="line-drop"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN “SOBRE LA DOCTORA” -->
+    <section class="about-section" id="sobre-mi">
+        <!-- Reemplazo de video web por imagen de fondo de alta resolución que nunca falla -->
+        <div class="section-bg-image"
+            style="background-image: url('https://images.unsplash.com/photo-1530026405186-ed1f139313f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        </div>
+
+        <div class="container about-grid relative z-10">
+            <div class="about-image-wrapper">
+                <div class="image-mask">
+                    <img src="dra vaismma.jpeg" alt="Dra. Carolina Vaisman" class="about-img"
+                        onerror="this.src='https://images.unsplash.com/photo-1594824467000-02e079730594?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="floating-badge parallax-element" data-speed="0.05">
+                    <i data-lucide="dna"></i>
+                    <span>Genómica Clínica y Precisión</span>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="reveal-mask">
+                    <h2 class="section-title reveal-text">La intersección exacta entre ciencia pura y decisión clínica.
+                    </h2>
+                </div>
+                <div class="about-text">
+                    <div class="reveal-mask">
+                        <p class="lead reveal-text delay-1">Lidero la evolución de la medicina genómica, donde un solo
+                            dato molecular puede redefinir el curso de una vida.</p>
+                    </div>
+                    <div class="reveal-mask">
+                        <p class="reveal-text delay-2">Cuento con una trayectoria profunda integrando disciplinas
+                            vitales: <strong>clínica médica, virología, biología molecular, investigación oncológica e
+                                inmunología.</strong> Esta polinización cruzada me permite construir visiones
+                            estratégicas complejas que entornos médicos convencionales no logran resolver.</p>
+                    </div>
+                </div>
+                <div class="quote-container">
+                    <blockquote class="elegant-quote split-text">
+                        "En oncología, la precisión no es un lujo tecnológico; es un imperativo ético para devolverle
+                        certeza a cada paciente."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PINNED HORIZONTAL EXPERTISE -->
+    <section class="expertise-horizontal" id="experiencia">
+        <div class="expertise-sticky-wrapper">
+            <div class="expertise-header">
+                <span class="subtitle">Ecosistema Científico</span>
+                <h2>Dominios de Precisión</h2>
+            </div>
+
+            <div class="expertise-slider">
+                <div class="expertise-card">
+                    <div class="card-inner">
+                        <div class="icon-orb"><i data-lucide="dna"></i></div>
+                        <div class="card-info">
+                            <h3>Oncología<br>Molecular</h3>
+                            <p>Análisis ultra-profundo de redes mutacionales para anticipar resistencia y trazar
+                                terapias estrictamente dirigidas al ADN del tumor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="card-inner">
+                        <div class="icon-orb"><i data-lucide="microscope"></i></div>
+                        <div class="card-info">
+                            <h3>Genómica<br>Clínica</h3>
+                            <p>Interpretación traslacional de secuenciación de última generación. Convirtiendo grandes
+                                volúmenes de datos en rutas de acción clínica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="card-inner">
+                        <div class="icon-orb"><i data-lucide="git-merge"></i></div>
+                        <div class="card-info">
+                            <h3>Inmunología y<br>Virología</h3>
+                            <p>Mapeo del microambiente tumoral. Diseñando estrategias biológicas para neutralizar la
+                                amenaza a nivel celular.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="card-inner">
+                        <div class="icon-orb"><i data-lucide="network"></i></div>
+                        <div class="card-info">
+                            <h3>Estrategia<br>Médico-Científica</h3>
+                            <p>Liderazgo de redes clínicas, desarrollo de paneles diagnósticos y asesoría board-level
+                                para industria biotecnológica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="progress-bar-container">
+            <div class="progress-bar"></div>
+        </div>
+    </section>
+
+    <!-- PARALLAX VISION SECTION -->
+    <section class="vision-parallax-section">
+        <div class="vision-video-wrapper vision-bg-parallax">
+             <video class="fullscreen-video grayscale-video" autoplay loop muted playsinline>
+                <source src="hospital.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="overlay-gradient" style="background: rgba(4,9,17,0.7);"></div>
+        <div class="vision-content-wrapper relative z-10">
+            <h2 class="huge-text split-text">Innovación</h2>
+            <p class="parallax-element" data-speed="0.1">La frontera tecnológica carece de sentido sin un impacto real,
+                palpable y profundo en la vida de quienes servimos.</p>
+        </div>
+    </section>
+
+    <!-- COLABORACIONES DUAL HOVER EFFECT -->
+    <section class="dual-section" id="colaboraciones">
+        <div class="container relative z-10">
+            <div class="section-top-header">
+                <div class="reveal-mask">
+                    <h2 class="section-title reveal-text">Ejes de Acción</h2>
+                </div>
+            </div>
+
+            <div class="dual-grid">
+                <!-- Collab -->
+                <div class="dual-card collab-card">
+                    <div class="card-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="tag">B2B / Científico</span>
+                        <h3>Colaboración e Instituciones</h3>
+                        <p>Diseño de protocolos clínicos, asesoría estratégica en oncología genómica y consultoría para
+                            alta gerencia farmacéutica.</p>
+                        <ul class="clean-list">
+                            <li><i data-lucide="check"></i> Investigación</li>
+                            <li><i data-lucide="check"></i> Consultoría Táctica</li>
+                        </ul>
+                        <div class="card-action">
+                            <i data-lucide="arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patients -->
+                <div class="dual-card patient-card" id="pacientes">
+                    <div class="card-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="tag tag-primary">Oncología Personalizada</span>
+                        <h3>Pacientes Clínicos</h3>
+                        <p>Traducción de hallazgos moleculares densos a un lenguaje claro. Comprensión diagnóstica de
+                            segunda opinión y brújula terapéutica.</p>
+                        <ul class="clean-list">
+                            <li><i data-lucide="check"></i> Biología explicada</li>
+                            <li><i data-lucide="check"></i> Empatía clínica</li>
+                        </ul>
+                        <div class="card-action">
+                            <i data-lucide="arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+        <div class="floating-shape shape-1" data-speed="-0.03"></div>
+        <div class="floating-shape shape-2" data-speed="0.05"></div>
+
+        <div class="container text-center relative z-10">
+            <h2 class="playfair-title huge split-text final-title">La diferencia entre un dato genético<br>y un nuevo
+                comienzo.</h2>
+            <div class="cta-buttons reveal-mask mt-4">
+                <div class="reveal-text delay-1 flex-justify">
+                    <a href="#cita" class="btn btn-primary btn-large btn-magnetic">Agendar consulta ahora</a>
+                    <a href="#contacto" class="btn btn-outline light-border btn-large btn-magnetic">Contratar
+                        consultoría</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <!-- ... Footer exacto anterior ... -->
+        <div class="container relative z-10">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Dra. Carolina Vaisman</h3>
+                    <p class="footer-prof">Oncología Molecular • Genómica Clínica</p>
+                    <p class="footer-desc">Una red de conocimiento dedicada exclusivamente a la excelencia médica y el
+                        progreso científico sin concesiones.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Directorio</h4>
+                    <ul>
+                        <li><a href="#sobre-mi">Perfil Profesional</a></li>
+                        <li><a href="#experiencia">Ecosistema de precisión</a></li>
+                        <li><a href="#colaboraciones">Consultoría e Industria</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contacto">
+                    <h4>Conexión</h4>
+                    <ul>
+                        <li><i data-lucide="mail"></i> dra@carolinavaisman.com</li>
+                        <li><i data-lucide="map-pin"></i> Clínicas Especialidad, CDMX</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dra. Carolina Vaisman. Precisión y Ciencia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BLOQUE DEL CHATBOT -->
+    <button class="chatbot-trigger btn-magnetic pulse-animation" id="chatbot-trigger">
+        <img src="chatbot.png" alt="Asistente Virtual" class="bot-avatar-img">
+        <span class="bot-tooltip">Asistente Virtual</span>
+    </button>
+
+    <div class="chatbot-window" id="chatbot-window">
+        <!-- ... Chatbot content ... -->
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="bot-avatar-small">A</div>
+                <div class="chat-title-group">
+                    <h4>A — Asistente Virtual Dra. Vaisman</h4>
+                    <span class="status-online">En línea ahora · Responde al instante</span>
+                </div>
+            </div>
+            <button class="close-chat" id="close-chat"><i data-lucide="x"></i></button>
+        </div>
+        <div class="chat-body">
+            <div class="message bot">
+                <p>Hola, represento a la Dra. Carolina Vaisman. ¿Qué aspecto de nuestra labor científica abordamos hoy?
+                </p>
+            </div>
+            <div class="quick-options">
+                <button class="quick-btn">Ver mis artículos médicos</button>
+                <button class="quick-btn">Agendar cita médica</button>
+                <button class="quick-btn">Tengo una pregunta general</button>
+            </div>
+        </div>
+        <div class="chat-footer">
+            <div class="input-group">
+                <input type="text" placeholder="Escribe tu pregunta...">
+                <button class="send-btn"><i data-lucide="send"></i></button>
+            </div>
+            <button class="alternative-contact">Prefiero contactar a recepción</button>
+        </div>
+    </div>
+
+    <!-- External Libraries para animaciones High-End -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
